@@ -1,0 +1,170 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel places</title>
+ <style>
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+header {
+    background: #fff;
+    padding: 15px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #2014c9;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+nav a.active {
+    color: #6914c9;
+    font-weight: bold;
+}
+.travel {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.travel h1 {
+    font-size: 32px;
+    color: #3b6ea5;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+ 
+.card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+.card-info {
+    padding: 15px;
+    text-align: left;
+    font-size: 14px;
+    color: #555;
+}
+
+
+@media (max-width: 900px) {
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+<head>
+    <body>
+        <header>
+    <div class="container nav">
+        <h2 class="logo">Go </h2>
+        <nav>
+         < <a href="index.html" target="_blank">Home</a>
+            <a href="travel blog.html" target="_blank">Blog</a>
+            <a href=" travel about.html" target="_blank">About</a>
+            <a href=" travel services.html" target="_blank">Services</a>
+            <a href="travel contact.html" target="_blank">Contact</a>
+            
+        </nav>
+    </div>
+</header>
+<section class="travel">
+    <h1>Start Your Journey</h1>
+    <p class="subtitle">The most searched places in Summer</p>
+
+    <div class="card-container">
+        <div class="card">
+            <img src="shimla.jpg" alt="">
+            <div class="card-info">
+                <span> Shimla</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="gangtok.webp" alt="">
+            <div class="card-info">
+                <span> Gangtok</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="kashmir.jpg" alt="">
+            <div class="card-info">
+                <span> Kashmir</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="munnar.jpg" alt="">
+            <div class="card-info">
+                <span> Munnar</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="ooty.jpg" alt="">
+            <div class="card-info">
+                <span> Ooty</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="kodaikanal picture.jpg" alt="">
+            <div class="card-info">
+                <span>Kodaikanal</span>
+            </div>
+        </div> 
+    </div>
+</section>
+</body>
+</head>
